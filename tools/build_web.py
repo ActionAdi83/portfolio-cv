@@ -8,6 +8,8 @@ SITE = "https://adriandragota.com/"
 EMAIL = "dragota.adrian@gmail.com"
 LINKEDIN = "https://www.linkedin.com/in/actionadi"
 PRICES = (390, 690, 1490)
+WA = "40724339349"
+WA_HUMAN = "+40 724 339 349"
 
 C = {}
 C["ro"] = dict(
@@ -17,7 +19,7 @@ C["ro"] = dict(
     nav=["Proiecte", "Pachete", "Cum lucrez", "Întrebări"], cta="Cere ofertă",
     eyebrow="Web design · SEO local · Multilingv",
     h1='Site-uri care <em>aduc clienți</em> pentru afaceri locale',
-    lead="Design modern, făcut de la zero pentru afacerea ta, optimizat pentru Google și pentru telefon, cu buton de WhatsApp și în limbile clienților tăi. De la idee până la site live, pe domeniul tău.",
+    lead="Design modern, făcut de la zero pentru afacerea ta, optimizat pentru Google și pentru telefon, cu buton de WhatsApp și în limbile clienților tăi. Site de prezentare gata în 1–2 zile, pe domeniul tău.",
     cta2="Vezi proiectele", from_="de la",
     trust=["Inginer software senior", "Site-uri live în Spania", "Română · Español · Català · English"],
     why_k="De ce contează", why_h="Un site bun lucrează pentru tine 24/7.",
@@ -36,28 +38,30 @@ C["ro"] = dict(
     demos=[("shop", "https://shop.adriandragota.com", "Magazin online", "Catalog administrabil, conturi de clienți, istoric comenzi și plăți online reale."),
            ("clinica", "https://clinica.adriandragota.com", "Programări online", "Programări pe intervale calculate din orarul clinicii și panou de administrare.")],
     visit="Vezi site-ul",
-    pk_k="Pachete", pk_h="Prețuri clare, fără surprize.", pk_note="Prețurile sunt orientative, de pornire. Primești o ofertă fixă după o discuție de 15 minute. Domeniul (aprox. 10 €/an) se plătește separat; găzduirea site-urilor de prezentare este gratuită.",
+    pk_k="Pachete", pk_h="Prețuri clare, fără surprize.", pk_note="Prețurile sunt orientative, de pornire. Primești o ofertă fixă după o discuție de 15 minute. Termenele încep după ce primesc textele și pozele. Domeniul (aprox. 10 €/an) se plătește separat; găzduirea site-urilor de prezentare este gratuită, iar pentru magazine online și site-uri complexe costă 10–15 €/lună. Modificări după lansare: 100 €/oră.",
     packs=[("Site de prezentare", "Pentru meseriași, firme mici și profesioniști care vor să arate serios online.",
-            ["Design personalizat, o pagină completă", "Adaptat pentru mobil", "Buton WhatsApp și apel", "Galerie foto și formular", "SEO de bază (titluri, descrieri, sitemap)", "Publicare pe domeniul tău + HTTPS"], False),
+            ["Gata în 1–2 zile", "Design personalizat, o pagină completă", "Adaptat pentru mobil", "Buton WhatsApp și apel", "Galerie foto și formular", "SEO de bază (titluri, descrieri, sitemap)", "Publicare pe domeniul tău + HTTPS"], False),
            ("Multilingv + SEO local", "Pentru afaceri care vor clienți din Google în zona lor, în mai multe limbi.",
-            ["Tot din Site de prezentare", "Până la 3 limbi", "Pagini separate pentru fiecare serviciu", "Pagini locale pentru orașele tale", "Date structurate pentru Google", "Google Search Console + ghid Google Business"], True),
+            ["Gata în 2–4 zile", "Tot din Site de prezentare", "Până la 3 limbi", "Pagini separate pentru fiecare serviciu", "Pagini locale pentru orașele tale", "Date structurate pentru Google", "Google Search Console + ghid Google Business"], True),
            ("Magazin online", "Pentru cine vrea să vândă online, cu plăți și comenzi.",
-            ["Catalog de produse administrabil", "Coș, conturi de clienți și istoric", "Panou de comenzi", "Plăți online", "SEO pentru produse", "Găzduire și întreținere, discutate în ofertă"], False)],
+            ["Catalog de produse administrabil", "Coș, conturi de clienți și istoric", "Panou de comenzi", "Plăți online", "SEO pentru produse", "Găzduire: 10–15 €/lună"], False)],
     rec="Recomandat", choose="Alege pachetul",
     pr_k="Cum lucrez", pr_h="De la prima discuție la site live.",
     steps=[("Discuție gratuită", "15 minute pe telefon sau WhatsApp: ce faci, cine sunt clienții tăi, ce vrei să obții."),
            ("Ofertă fixă", "Primești prețul final și termenul, fără costuri ascunse."),
            ("Design și conținut", "Construiesc site-ul și îți trimit un link de previzualizare. Facem ajustările împreună."),
            ("Lansare și SEO", "Publicare pe domeniul tău, HTTPS, Google Search Console și sfaturi pentru Google Business."),
-           ("Suport", "Rămân disponibil pentru modificări și întrebări după lansare.")],
+           ("După lansare", "Modificări la 100 €/oră sau, dacă preferi, îți predau site-ul și administrarea, ca să-l gestioneze altcineva.")],
     faq_k="Întrebări frecvente", faq_h="Ce mă întreabă clienții.",
-    faq=[("Cât durează?", "Un site de prezentare este gata de obicei în 1–2 săptămâni, în funcție de cât de repede avem textele și pozele."),
+    faq=[("Cât durează?", "Un site de prezentare este gata în 1–2 zile, iar un site multilingv cu SEO local în 2–4 zile, din momentul în care am textele și pozele. Pentru magazin online, termenul îl stabilim în ofertă."),
          ("Am nevoie deja de domeniu?", "Nu. Te ajut să alegi și să cumperi domeniul, apoi îl configurez eu."),
          ("Cine scrie textele?", "Pot porni de la informațiile tale și le scriu eu, optimizate pentru Google, în toate limbile site-ului."),
-         ("Cât plătesc lunar?", "Pentru un site de prezentare, de obicei doar domeniul (aprox. 10 €/an). Găzduirea este gratuită."),
+         ("Cât plătesc lunar?", "Pentru un site de prezentare, de obicei doar domeniul (aprox. 10 €/an). Găzduirea este gratuită. Pentru magazine online și site-uri complexe, găzduirea costă 10–15 €/lună."),
          ("Lucrezi și pentru firme din Spania?", "Da. Am site-uri live în Barcelona, în spaniolă și catalană, și vorbim în română."),
-         ("Pot face modificări mai târziu?", "Da. Îmi trimiți ce vrei schimbat și actualizez site-ul.")],
-    c_k="Contact", c_h="Hai să-ți facem un site care aduce clienți.", c_lead="Spune-mi pe scurt ce afacere ai și ce ai nevoie. Îți răspund în cel mult 24 de ore.",
+         ("Pot face modificări mai târziu?", "Da. Modificările după lansare costă 100 €/oră. Dacă preferi, îți predau codul, domeniul și accesul, ca să administreze site-ul altcineva."),
+         ("Al cui este site-ul?", "Al tău. Domeniul este pe numele tău, iar la cerere îți predau tot: codul site-ului și accesele.")],
+    c_k="Contact", c_h="Hai să-ți facem un site care aduce clienți.", c_lead="Scrie-mi pe WhatsApp sau spune-mi pe scurt ce afacere ai și ce ai nevoie. Îți răspund în cel mult 24 de ore.",
+    wa_text="Bună, Adrian! Aș vrea un site pentru afacerea mea.", wa_btn="Scrie-mi pe WhatsApp", f_or="sau prin email",
     f_name="Nume", f_biz="Afacerea ta", f_biz_ph="Ex.: instalator în Barcelona", f_pack="Pachet", f_msg="Mesaj", f_msg_ph="Ce ai nevoie? Ai deja domeniu sau site?",
     f_btn="Trimite pe email", f_note="Se deschide aplicația ta de email cu mesajul gata completat.",
     mail_subject="Cerere ofertă site", back="← CV și experiență", foot="Web design și dezvoltare: de la idee la site live.",
@@ -70,7 +74,7 @@ C["es"] = dict(
     nav=["Proyectos", "Packs", "Cómo trabajo", "Preguntas"], cta="Pedir presupuesto",
     eyebrow="Diseño web · SEO local · Multilingüe",
     h1='Páginas web que <em>traen clientes</em> a negocios locales',
-    lead="Diseño moderno hecho a medida para tu negocio, optimizado para Google y para el móvil, con botón de WhatsApp y en los idiomas de tus clientes. De la idea a la web publicada en tu dominio.",
+    lead="Diseño moderno hecho a medida para tu negocio, optimizado para Google y para el móvil, con botón de WhatsApp y en los idiomas de tus clientes. Web de presentación lista en 1–2 días, en tu dominio.",
     cta2="Ver proyectos", from_="desde",
     trust=["Ingeniero de software sénior", "Webs publicadas en Barcelona", "Español · Català · English · Română"],
     why_k="Por qué importa", why_h="Una buena web trabaja para ti 24/7.",
@@ -89,28 +93,30 @@ C["es"] = dict(
     demos=[("shop", "https://shop.adriandragota.com", "Tienda online", "Catálogo administrable, cuentas de cliente, historial de pedidos y pagos online reales."),
            ("clinica", "https://clinica.adriandragota.com", "Citas online", "Reservas por franjas calculadas a partir del horario de la clínica y panel de administración.")],
     visit="Ver la web",
-    pk_k="Packs", pk_h="Precios claros, sin sorpresas.", pk_note="Precios orientativos de partida. Recibes un presupuesto cerrado tras una llamada de 15 minutos. El dominio (aprox. 10 €/año) se paga aparte; el alojamiento de las webs de presentación es gratuito.",
+    pk_k="Packs", pk_h="Precios claros, sin sorpresas.", pk_note="Precios orientativos de partida. Recibes un presupuesto cerrado tras una llamada de 15 minutos. Los plazos empiezan cuando tengo los textos y las fotos. El dominio (aprox. 10 €/año) se paga aparte; el alojamiento de las webs de presentación es gratuito; para tiendas online y webs complejas cuesta 10–15 €/mes. Cambios tras el lanzamiento: 100 €/hora.",
     packs=[("Web de presentación", "Para autónomos, profesionales y pequeños negocios que quieren una imagen seria online.",
-            ["Diseño a medida, una página completa", "Adaptada al móvil", "Botón de WhatsApp y llamada", "Galería de fotos y formulario", "SEO básico (títulos, descripciones, sitemap)", "Publicación en tu dominio + HTTPS"], False),
+            ["Lista en 1–2 días", "Diseño a medida, una página completa", "Adaptada al móvil", "Botón de WhatsApp y llamada", "Galería de fotos y formulario", "SEO básico (títulos, descripciones, sitemap)", "Publicación en tu dominio + HTTPS"], False),
            ("Multilingüe + SEO local", "Para negocios que quieren clientes desde Google en su zona, en varios idiomas.",
-            ["Todo lo de la Web de presentación", "Hasta 3 idiomas", "Página propia para cada servicio", "Páginas locales para tus localidades", "Datos estructurados para Google", "Google Search Console + guía de Google Business"], True),
+            ["Lista en 2–4 días", "Todo lo de la Web de presentación", "Hasta 3 idiomas", "Página propia para cada servicio", "Páginas locales para tus localidades", "Datos estructurados para Google", "Google Search Console + guía de Google Business"], True),
            ("Tienda online", "Para vender online, con pagos y pedidos.",
-            ["Catálogo de productos administrable", "Carrito, cuentas de cliente e historial", "Panel de pedidos", "Pagos online", "SEO para productos", "Alojamiento y mantenimiento, en el presupuesto"], False)],
+            ["Catálogo de productos administrable", "Carrito, cuentas de cliente e historial", "Panel de pedidos", "Pagos online", "SEO para productos", "Alojamiento: 10–15 €/mes"], False)],
     rec="Recomendado", choose="Elegir pack",
     pr_k="Cómo trabajo", pr_h="De la primera llamada a la web publicada.",
     steps=[("Llamada gratuita", "15 minutos por teléfono o WhatsApp: a qué te dedicas, quiénes son tus clientes, qué quieres conseguir."),
            ("Presupuesto cerrado", "Recibes el precio final y el plazo, sin costes ocultos."),
            ("Diseño y contenido", "Construyo la web y te envío un enlace de vista previa. Hacemos los ajustes juntos."),
            ("Lanzamiento y SEO", "Publicación en tu dominio, HTTPS, Google Search Console y consejos para Google Business."),
-           ("Soporte", "Sigo disponible para cambios y dudas después del lanzamiento.")],
+           ("Después del lanzamiento", "Cambios a 100 €/hora o, si lo prefieres, te entrego la web y su gestión para que la administre otra persona.")],
     faq_k="Preguntas frecuentes", faq_h="Lo que me preguntan los clientes.",
-    faq=[("¿Cuánto se tarda?", "Una web de presentación suele estar lista en 1–2 semanas, según lo rápido que tengamos textos y fotos."),
+    faq=[("¿Cuánto se tarda?", "Una web de presentación está lista en 1–2 días y una web multilingüe con SEO local en 2–4 días, desde que tengo los textos y las fotos. Para una tienda online, el plazo se fija en el presupuesto."),
          ("¿Necesito tener ya un dominio?", "No. Te ayudo a elegirlo y comprarlo, y yo me encargo de configurarlo."),
          ("¿Quién escribe los textos?", "Puedo partir de tu información y redactarlos yo, optimizados para Google, en todos los idiomas de la web."),
-         ("¿Cuánto pago al mes?", "En una web de presentación, normalmente solo el dominio (aprox. 10 €/año). El alojamiento es gratuito."),
+         ("¿Cuánto pago al mes?", "En una web de presentación, normalmente solo el dominio (aprox. 10 €/año). El alojamiento es gratuito. Para tiendas online y webs complejas, el alojamiento cuesta 10–15 €/mes."),
          ("¿Trabajas con negocios en España?", "Sí. Tengo webs publicadas en Barcelona, en español y catalán."),
-         ("¿Puedo hacer cambios más adelante?", "Sí. Me dices qué quieres cambiar y actualizo la web.")],
-    c_k="Contacto", c_h="Hagamos una web que te traiga clientes.", c_lead="Cuéntame brevemente qué negocio tienes y qué necesitas. Te respondo en menos de 24 horas.",
+         ("¿Puedo hacer cambios más adelante?", "Sí. Los cambios tras el lanzamiento cuestan 100 €/hora. Si lo prefieres, te entrego el código, el dominio y los accesos para que gestione la web otra persona."),
+         ("¿De quién es la web?", "Tuya. El dominio está a tu nombre y, si lo pides, te entrego todo: el código de la web y los accesos.")],
+    c_k="Contacto", c_h="Hagamos una web que te traiga clientes.", c_lead="Escríbeme por WhatsApp o cuéntame brevemente qué negocio tienes y qué necesitas. Te respondo en menos de 24 horas.",
+    wa_text="¡Hola, Adrian! Me gustaría una web para mi negocio.", wa_btn="Escríbeme por WhatsApp", f_or="o por email",
     f_name="Nombre", f_biz="Tu negocio", f_biz_ph="Ej.: fontanero en Barcelona", f_pack="Pack", f_msg="Mensaje", f_msg_ph="¿Qué necesitas? ¿Ya tienes dominio o web?",
     f_btn="Enviar por email", f_note="Se abrirá tu aplicación de email con el mensaje ya preparado.",
     mail_subject="Solicitud de presupuesto web", back="← CV y experiencia", foot="Diseño y desarrollo web: de la idea a la web publicada.",
@@ -126,6 +132,7 @@ ICONS = {
     "ext": '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
     "plus": '<path d="M12 5v14M5 12h14"/>',
     "mail": '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/>',
+    "wa": '<path d="M3.5 20.5 4.8 16.3A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c0 3.4 3 6.4 6.4 6.4l1.1-1.5-2-1.1-1 .9c-1-.4-2.4-1.8-2.8-2.8l.9-1-1.1-2z"/>',
     "in": '<rect x="2" y="2" width="20" height="20" rx="4"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 0 1 4 0v4M11 10v7"/>',
 }
 
@@ -138,10 +145,11 @@ def render(k):
     t = C[k]
     p = "../" * t["path"].count("/")  # to site root
     url = SITE + t["path"]
+    wa = f"https://wa.me/{WA}?text=" + t["wa_text"].replace(" ", "%20").replace("!", "%21").replace(",", "%2C")
     alt = "\n".join(f'<link rel="alternate" hreflang="{C[x]["lang"]}" href="{SITE + C[x]["path"]}">' for x in C)
     langs = "".join(f'<a href="{p}{C[x]["path"]}" aria-current="{"true" if x == k else "false"}" lang="{C[x]["lang"]}">{C[x]["label"]}</a>' for x in C)
     ld = {"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Adrian Dragota — Web design",
-          "url": url, "email": EMAIL, "image": SITE + "assets/img/work/danielbota.webp", "description": t["desc"],
+          "url": url, "email": EMAIL, "telephone": "+" + WA, "image": SITE + "assets/img/work/danielbota.webp", "description": t["desc"],
           "founder": {"@type": "Person", "name": "Adrian Dragota", "sameAs": [LINKEDIN]},
           "areaServed": [{"@type": "Country", "name": "Romania"}, {"@type": "Country", "name": "Spain"}],
           "makesOffer": [{"@type": "Offer", "name": n, "price": str(pr), "priceCurrency": "EUR"} for (n, *_), pr in zip(t["packs"], PRICES)]}
@@ -201,7 +209,7 @@ def render(k):
     <a class="logo" href="{p}{t['path']}">Adrian<span>Dragota</span><em>web</em></a>
     <nav class="hd__nav"><a href="#work">{t['nav'][0]}</a><a href="#packs">{t['nav'][1]}</a><a href="#process">{t['nav'][2]}</a><a href="#faq">{t['nav'][3]}</a></nav>
     <div class="langs">{langs}</div>
-    <a class="btn btn--accent btn--sm" href="#contact">{t['cta']}</a>
+    <a class="btn btn--accent btn--sm" href="{wa}" target="_blank" rel="noopener">{ic('wa')}WhatsApp</a>
   </div>
 </header>
 <main>
@@ -211,7 +219,7 @@ def render(k):
         <span class="eyebrow">{t['eyebrow']}</span>
         <h1>{t['h1']}</h1>
         <p class="lead">{t['lead']}</p>
-        <div class="ctas"><a class="btn btn--accent" href="#contact">{t['cta']}{ic('arrow')}</a><a class="btn btn--ghost" href="#work">{t['cta2']}</a></div>
+        <div class="ctas"><a class="btn btn--wa" href="{wa}" target="_blank" rel="noopener">{ic('wa')}{t['wa_btn']}</a><a class="btn btn--ghost" href="#contact">{t['cta']}</a><a class="btn btn--ghost" href="#work">{t['cta2']}</a></div>
         <div class="trust">{trust}</div>
       </div>
       <div class="hero__art" aria-hidden="true">
@@ -269,6 +277,7 @@ def render(k):
           <h2>{t['c_h']}</h2>
           <p class="lead">{t['c_lead']}</p>
           <div class="cch">
+            <a class="cch__wa" href="{wa}" target="_blank" rel="noopener">{ic('wa')}{t['wa_btn']} · {WA_HUMAN}</a>
             <a href="mailto:{EMAIL}">{ic('mail')}{EMAIL}</a>
             <a href="{LINKEDIN}" target="_blank" rel="noopener">{ic('in')}LinkedIn</a>
           </div>
@@ -286,6 +295,7 @@ def render(k):
   </section>
 </main>
 <footer class="ft"><div class="wrap ft__in"><span>© <span data-y>2026</span> Adrian Dragota · {t['foot']}</span><a href="{p}">{t['back']}</a></div></footer>
+<a class="fab" href="{wa}" target="_blank" rel="noopener" aria-label="WhatsApp">{ic('wa')}</a>
 <script src="{p}web/web.js" defer></script>
 </body>
 </html>
