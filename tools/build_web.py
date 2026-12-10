@@ -122,6 +122,61 @@ C["es"] = dict(
     mail_subject="Solicitud de presupuesto web", back="← CV y experiencia", foot="Diseño y desarrollo web: de la idea a la web publicada.",
 )
 
+C["en"] = dict(
+    lang="en", locale="en_GB", path="web/en/", label="EN",
+    title="Website design for small and local businesses | Adrian Dragota",
+    desc="Modern websites for local businesses and freelancers: custom design, local SEO, multilingual (English, Spanish, Catalan, Romanian) and WhatsApp. Business websites from €390.",
+    nav=["Projects", "Packages", "How I work", "FAQ"], cta="Get a quote",
+    eyebrow="Web design · Local SEO · Multilingual",
+    h1='Websites that <em>bring customers</em> to local businesses',
+    lead="Modern design built from scratch for your business, optimised for Google and for mobile, with a WhatsApp button and in your customers' languages. A business website ready in 1–2 days, on your own domain.",
+    cta2="See projects", from_="from",
+    trust=["Senior software engineer", "Live websites in Barcelona", "English · Español · Català · Română"],
+    why_k="Why it matters", why_h="A good website works for you 24/7.",
+    why=[("search", "Found on Google", "Separate pages per service and per town, structured data and a sitemap, so you show up when people search for what you offer."),
+         ("chat", "Contacted instantly", "WhatsApp and call buttons on every page. Customers reach you in 2 seconds, with no long forms."),
+         ("phone", "Flawless on mobile", "Most customers look for you on their phone. The site is designed mobile-first: fast and clear."),
+         ("globe", "Speaks your customers' language", "English, Spanish, Catalan, Romanian: each language gets its own pages, so Google shows you in all of them.")],
+    work_k="Projects", work_h="Real websites, live right now.",
+    cases=[dict(id="danielbota", url="https://danielbota.es", name="Frigo Dani & Inter-Car", tag="Air conditioning & towing · Barcelona",
+                text="A trilingual (ES/CA/EN) site for an air-conditioning technician who also runs a tow-truck service: 34 pages, dedicated pages per service and per town in the Vallès area, a filterable gallery and a form that sends the request straight to WhatsApp.",
+                bullets=["34 pages in 3 languages", "Local SEO for 7 towns", ".es domain + Cloudflare + HTTPS"]),
+           dict(id="sacra", url="https://sacrabarcelona.com", name="Sacra Barcelona", tag="Wellness studio · Barcelona",
+                text="An elegant site for a massage and therapy studio in the Gothic Quarter, in English, Spanish and Catalan, with WhatsApp bookings, opening hours and structured data for Google.",
+                bullets=["Custom brand design", "EN / ES / CA", "WhatsApp bookings"])],
+    demos_h="Demo projects with advanced features",
+    demos=[("shop", "https://shop.adriandragota.com", "Online shop", "Editable catalogue, customer accounts, order history and real online payments."),
+           ("clinica", "https://clinica.adriandragota.com", "Online booking", "Appointment slots computed from the clinic's schedule, plus an admin dashboard.")],
+    visit="Visit the site",
+    pk_k="Packages", pk_h="Clear prices, no surprises.", pk_note="Starting prices. You get a fixed quote after a 15-minute call. Timelines start once I have your texts and photos. The domain (approx. €10/year) is paid separately; hosting for business websites is free, while online shops and complex sites cost €10–15/month. Changes after launch: €100/hour.",
+    packs=[("Business website", "For tradespeople, freelancers and small businesses that want to look professional online.",
+            ["Ready in 1–2 days", "Custom design, one complete page", "Mobile-friendly", "WhatsApp and call buttons", "Photo gallery and contact form", "Basic SEO (titles, descriptions, sitemap)", "Published on your domain + HTTPS"], False),
+           ("Multilingual + local SEO", "For businesses that want customers from Google in their area, in several languages.",
+            ["Ready in 2–4 days", "Everything in Business website", "Up to 3 languages", "A dedicated page for each service", "Local pages for your towns", "Structured data for Google", "Google Search Console + Google Business guide"], True),
+           ("Online shop", "For selling online, with payments and orders.",
+            ["Editable product catalogue", "Cart, customer accounts and order history", "Orders dashboard", "Online payments", "Product SEO", "Hosting: €10–15/month"], False)],
+    rec="Recommended", choose="Choose package",
+    pr_k="How I work", pr_h="From the first call to a live website.",
+    steps=[("Free call", "15 minutes by phone or WhatsApp: what you do, who your customers are, what you want to achieve."),
+           ("Fixed quote", "You get the final price and timeline, with no hidden costs."),
+           ("Design and content", "I build the site and send you a preview link. We make adjustments together."),
+           ("Launch and SEO", "Published on your domain, HTTPS, Google Search Console and tips for Google Business."),
+           ("After launch", "Changes at €100/hour or, if you prefer, I hand over the site and its management to someone else.")],
+    faq_k="FAQ", faq_h="What clients ask me.",
+    faq=[("How long does it take?", "A business website is ready in 1–2 days and a multilingual site with local SEO in 2–4 days, once I have the texts and photos. For an online shop, the timeline is set in the quote."),
+         ("Do I need a domain already?", "No. I'll help you choose and buy one, then I set it up."),
+         ("Who writes the texts?", "I can start from your information and write them myself, optimised for Google, in every language of the site."),
+         ("How much do I pay per month?", "For a business website, usually just the domain (approx. €10/year). Hosting is free. For online shops and complex sites, hosting costs €10–15/month."),
+         ("Do you work with businesses in Spain?", "Yes. I have live websites in Barcelona, in Spanish, Catalan and English."),
+         ("Can I make changes later?", "Yes. Changes after launch cost €100/hour. If you prefer, I hand over the code, domain and access so someone else can manage the site."),
+         ("Who owns the website?", "You do. The domain is in your name and, on request, I hand everything over: the site's code and all access.")],
+    c_k="Contact", c_h="Let's build a website that brings you customers.", c_lead="Message me on WhatsApp or tell me briefly about your business and what you need. I reply within 24 hours.",
+    wa_text="Hi Adrian! I would like a website for my business.", wa_btn="Message me on WhatsApp", f_or="or by email",
+    f_name="Name", f_biz="Your business", f_biz_ph="E.g. plumber in Barcelona", f_pack="Package", f_msg="Message", f_msg_ph="What do you need? Do you already have a domain or website?",
+    f_btn="Send by email", f_note="Your email app will open with the message ready to send.",
+    mail_subject="Website quote request", back="← CV and experience", foot="Web design and development: from idea to live website.",
+)
+
 ICONS = {
     "search": '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
     "chat": '<path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12z"/>',
@@ -139,6 +194,10 @@ ICONS = {
 
 def ic(n):
     return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[n]}</svg>'
+
+
+def eur(n, k):
+    return f"€{n:,}" if k == "en" else f"{n:,}".replace(",", ".") + " €"
 
 
 def render(k):
@@ -175,7 +234,7 @@ def render(k):
         <article class="pack rv{' pack--rec' if rec else ''}">
           {f'<span class="pack__badge">{t["rec"]}</span>' if rec else ''}
           <h3>{n}</h3><p class="pack__for">{d}</p>
-          <div class="pack__price"><small>{t['from_']}</small><b>{f"{pr:,}".replace(",", ".")} €</b></div>
+          <div class="pack__price"><small>{t['from_']}</small><b>{eur(pr, k)}</b></div>
           <ul>{''.join(f'<li>{ic("check")}{f}</li>' for f in feats)}</ul>
           <a class="btn {'btn--light' if rec else 'btn--dark'}" href="#contact" data-pack="{n}">{t['choose']}{ic('arrow')}</a>
         </article>""" for (n, d, feats, rec), pr in zip(t["packs"], PRICES))
@@ -192,7 +251,7 @@ def render(k):
 <meta name="description" content="{t['desc']}">
 <link rel="canonical" href="{url}">
 {alt}
-<link rel="alternate" hreflang="x-default" href="{SITE}web/">
+<link rel="alternate" hreflang="x-default" href="{SITE}web/en/">
 <meta property="og:type" content="website"><meta property="og:locale" content="{t['locale']}">
 <meta property="og:title" content="{t['title']}"><meta property="og:description" content="{t['desc']}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}assets/img/work/danielbota.webp">
@@ -226,7 +285,7 @@ def render(k):
         <div class="frame frame--a"><img src="{p}assets/img/work/danielbota.webp" alt=""></div>
         <div class="frame frame--b"><img src="{p}assets/img/work/sacra.webp" alt=""></div>
         <div class="frame frame--m"><img src="{p}assets/img/work/danielbota-m.webp" alt=""></div>
-        <div class="price-chip"><small>{t['from_']}</small><b>{PRICES[0]} €</b></div>
+        <div class="price-chip"><small>{t['from_']}</small><b>{eur(PRICES[0], k)}</b></div>
       </div>
     </div>
   </section>
