@@ -401,6 +401,8 @@ code {
 .project-visual--ithaca { background: linear-gradient(135deg, #1f2d3d, #3a5266); }
 .project-visual--shop   { background: linear-gradient(135deg, #2f7a78, #56b7ac); }
 .project-visual--clinic { background: linear-gradient(135deg, #3f6fa8, #79b4d6); }
+.project-visual--sacra  { background: linear-gradient(135deg, #8a4b3c, #d4a07a); }
+.project-visual--danielbota { background: linear-gradient(135deg, #0d1d38, #33c4ff 60%, #ffb020); }
 
 .mock-window {
   width: 100%;
